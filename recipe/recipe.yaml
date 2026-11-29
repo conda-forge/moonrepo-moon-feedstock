@@ -2,7 +2,7 @@ schema_version: 1
 
 context:
   name: moonrepo-moon
-  version: "2.6.6"
+  version: "2.6.7"
 
 package:
   name: ${{ name|lower }}
@@ -10,7 +10,7 @@ package:
 
 source:
   url: https://github.com/moonrepo/moon/archive/refs/tags/v${{ version }}.tar.gz
-  sha256: c488915d88621582274baa829ab85b06451273e409b31d6bafa43b4aba65871e
+  sha256: 9feff287ab1e8f39962b7c14d653ce2cb958a4d6f112d8e17f319eaa361003a2
 
 build:
   number: 0
